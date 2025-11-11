@@ -1,0 +1,2 @@
+echo -e "OrderID: 101, Item: Laptop, Qty:1\nOrderID: 102, Item: Phone, Qty:2\nOrderID: 103, Item: Mouse, Qty:3\nOrderID: 104, Item: Keyboard, Qty:1\nOrderID: 105, Item: Tablet, Qty:1\nOrderID: 106, Item: Headphones, Qty:2\nOrderID: 107, Item: Charger, Qty:4\nOrderID: 108, Item: Monitor, Qty:1\nOrderID: 109, Item: Webcam, Qty:2\nOrderID: 110, Item: Speaker, Qty:1" > /var/orders/pending/order1.txt
+

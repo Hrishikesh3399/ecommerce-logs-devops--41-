@@ -1,0 +1,4 @@
+8.0K	/home/hrishi/orders/completed
+12K	/home/hrishi/orders/logs
+4.0K	/home/hrishi/orders/pending
+32K	/home/hrishi/orders
